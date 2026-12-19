@@ -190,7 +190,7 @@ Experimental results, feature importance comparisons, confusion matrices and abl
 
 GitHub: [shruti2117](https://github.com/shruti2117)
 
-LinkedIn: [Shruti Sharma](https://www.linkedin.com/in/shruti-bb5725384/)
+LinkedIn: [Shruti](https://www.linkedin.com/in/shruti-bb5725384/)
 
 ---
 
