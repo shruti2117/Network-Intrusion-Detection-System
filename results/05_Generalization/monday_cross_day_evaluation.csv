@@ -1,0 +1,5 @@
+Model,Features,Total Records,False Positives,False Positive Rate (%)
+Decision Tree,With Destination Port,529481,211,0.0399
+Random Forest,With Destination Port,529481,332,0.0627
+Decision Tree,Without Destination Port,529481,489,0.0924
+Random Forest,Without Destination Port,529481,999,0.1887

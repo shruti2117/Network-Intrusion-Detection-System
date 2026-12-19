@@ -1,0 +1,4 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1
+Tuned Decision Tree,0.998636,0.967041,0.979114,0.97281
+Tuned Random Forest,0.998027,0.948445,0.99207,0.964882
+Extra Trees - Moderated,0.99763,0.945418,0.975567,0.95586

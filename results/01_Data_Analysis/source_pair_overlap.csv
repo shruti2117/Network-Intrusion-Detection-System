@@ -1,0 +1,11 @@
+source_1,source_2,shared_feature_combinations
+Tuesday-WorkingHours.pcap_ISCX.csv,Wednesday-workingHours.pcap_ISCX.csv,8071
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Wednesday-workingHours.pcap_ISCX.csv,6640
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Wednesday-workingHours.pcap_ISCX.csv,4772
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Tuesday-WorkingHours.pcap_ISCX.csv,4288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Tuesday-WorkingHours.pcap_ISCX.csv,3420
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Friday-WorkingHours-Morning.pcap_ISCX.csv,2971
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Wednesday-workingHours.pcap_ISCX.csv,2745
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Tuesday-WorkingHours.pcap_ISCX.csv,1936
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Friday-WorkingHours-Morning.pcap_ISCX.csv,1726
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,1523

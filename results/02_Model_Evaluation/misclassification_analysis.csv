@@ -1,0 +1,11 @@
+Actual,Decision Tree Errors,Random Forest Errors
+BENIGN,46,80
+Bot,11,4
+DDoS,5,3
+DoS GoldenEye,1,1
+DoS Hulk,9,8
+DoS Slowhttptest,2,2
+DoS slowloris,2,2
+FTP-Patator,1,0
+PortScan,4,3
+SSH-Patator,0,1

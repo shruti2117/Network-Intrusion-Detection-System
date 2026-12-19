@@ -1,0 +1,11 @@
+Label,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Friday-WorkingHours-Morning.pcap_ISCX.csv,Tuesday-WorkingHours.pcap_ISCX.csv,Wednesday-workingHours.pcap_ISCX.csv
+BENIGN,97686,127292,188955,431813,439683
+Bot,0,0,1956,0,0
+DDoS,128025,0,0,0,0
+DoS GoldenEye,0,0,0,0,10293
+DoS Hulk,0,0,0,0,230124
+DoS Slowhttptest,0,0,0,0,5499
+DoS slowloris,0,0,0,0,5796
+FTP-Patator,0,0,0,7935,0
+PortScan,0,158804,0,0,0
+SSH-Patator,0,0,0,5897,0

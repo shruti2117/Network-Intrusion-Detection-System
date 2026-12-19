@@ -1,0 +1,2 @@
+Model,Test_Source,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Attack_Precision,Attack_Recall,Attack_F1
+Decision Tree,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,0.7844899008023535,0.8328923940752594,0.8098131188028412,0.7831176254867587,0.997805147243265,0.6214176918570592,0.7658658914019745

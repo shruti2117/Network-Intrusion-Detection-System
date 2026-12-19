@@ -1,0 +1,3 @@
+Model,Configuration,Accuracy,Macro Precision,Macro Recall,Macro F1
+Decision Tree,"max_depth=25, min_samples_leaf=2",0.998441528456536,0.967866152234906,0.978804133633455,0.9732305432743324
+Random Forest,"100 trees, max_depth=30, min_samples_leaf=2",0.9979989994997499,0.9461306626340769,0.9894160639064049,0.9628872956663874

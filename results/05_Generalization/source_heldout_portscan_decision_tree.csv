@@ -1,0 +1,2 @@
+Model,Test_Source,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Attack_Precision,Attack_Recall,Attack_F1
+Decision Tree,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,0.4453819696884962,0.49302098545672834,0.49984499407400207,0.31267040762403603,0.541191381495564,0.005377698294753281,0.010649574141736604

@@ -1,0 +1,5 @@
+label,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Friday-WorkingHours-Morning.pcap_ISCX.csv,Tuesday-WorkingHours.pcap_ISCX.csv,Wednesday-workingHours.pcap_ISCX.csv
+BENIGN,4,7,10,33,48
+DDoS,1,0,0,0,0
+DoS Hulk,0,0,0,0,4646
+DoS slowloris,0,0,0,0,1
